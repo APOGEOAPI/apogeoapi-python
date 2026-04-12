@@ -1,0 +1,38 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "apogeoapi"
+version = "1.0.0"
+description = "Official Python SDK for ApogeoAPI — IP geolocation, countries, cities, and exchange rates"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "ApogeoAPI", email = "support@apogeoapi.com" }]
+keywords = ["geolocation", "ip", "countries", "cities", "exchange-rates", "api", "sdk"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-mock"]
+
+[project.urls]
+Homepage = "https://apogeoapi.com"
+Documentation = "https://api.apogeoapi.com/api/docs"
+Repository = "https://github.com/APOGEOAPI/apogeoapi-python"
+"Bug Tracker" = "https://github.com/APOGEOAPI/apogeoapi-python/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/apogeoapi"]
