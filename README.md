@@ -93,8 +93,8 @@ except ApogeoAPIError as e:
 
 ## Get an API key
 
-Sign up at [apogeoapi.com](https://apogeoapi.com). Free plan: 1,000 requests/month
-with a **14-day full-access trial** on signup.
+Sign up at [apogeoapi.com](https://apogeoapi.com). Every plan starts with a
+**30-day free trial** (card required), then from $9/month.
 
 ## License
 
